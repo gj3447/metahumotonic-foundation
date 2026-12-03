@@ -2,6 +2,16 @@
 
 **현재 단계는 설립지 결정 전이다.** 미국에서 비영리법인을 세우고 AI로 일상 운영을 맡기려는 창립자의 요청을 바탕으로 작성했다. 첫 결정은 연구와 자금 관리를 실제로 어디에서 수행할지다. 미국 내 활동 거점이 정해져 있다면 그 주의 설립·등록 의무를 먼저 비교한다. 미국 밖에서 운영할 계획이라면 설립 주와 실제 운영국 양쪽의 등록·세무 쟁점을 확인한다. 아래 델라웨어 서식은 이 결정을 앞당기기 위한 작업본이다. [창립자 발언](../../records/2026-10-10/user-sources.json) · [프로젝트 헌장](../../CHARTER.md)
 
+## 어느 주에 설립할지
+
+**미국에 주 운영지가 있으면 그 주에서 비영리법인을 설립하는 경로를 우선한다.** 2010–2019년 미국 Form 990 신고자료를 분석한 Peter Molk의 연구에서 1,592,063건의 단체·연도 관측 중 94.94%는 신고상 본부와 설립 관할이 같았다. 나머지 5.06% 중 델라웨어의 비중은 16.98%로 가장 컸다. 한 단체가 여러 해 관측될 수 있고, 연구는 해외 본부와 사적 재단(private foundation)을 제외했다. [원 연구 표 2·3과 표본 기준](https://ilr.law.uiowa.edu/sites/ilr.law.uiowa.edu/files/2023-05/A5_Molk.pdf#page=24)
+
+**미국 내 주 운영지가 없고 독립 미국 법인을 세우려면 델라웨어 비주식 비영리법인을 1순위 후보로 준비한다.** Python Software Foundation과 Apache Software Foundation이 이 형태로 설립됐고, 주정부가 비영리 설립 서식을 공개한다. 두 재단의 설립증서는 메타휴모토닉의 설립 형태를 고를 때 참고할 사례다. 메타휴모토닉의 면세 심사에서는 자체 라이선스와 관계회사 거래, 연구 성과의 공개 조건을 설명해야 한다. [Python 설립증서](https://www.python.org/psf/records/incorporation/) · [Apache 설립증서](https://www.apache.org/foundation/records/certificate.html) · [델라웨어 서식](https://corp.delaware.gov/corpformsexemptcorp09/) · [IRS의 공익 연구 기준](https://www.irs.gov/publications/p557)
+
+한국에서 의사결정과 자금 관리를 할 경우, 미국 접수 전 한국 측 세무 검토에는 이사회가 어디서 열리고 누가 어디에서 예산·계약을 승인하는지 전달한다. 한국 법인세법은 사업의 실질적 관리장소를 내국법인 판단 기준에 포함한다. 한국 거주자가 미국 법인에 출연할 때에는 첫 송금 전에 외국환은행에 거래 목적과 출연 조건을 제시해 신고 적용 여부를 확인한다. [법인세법 제2조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1030550337) · [한국은행 자본거래 안내](https://www.bok.or.kr/portal/main/contents.do?menuNo=200405)
+
+창립자 출연으로 첫 연구를 직접 수행하는 계획에는 **일반 Form 1023**을 준비한다. 구체적인 연구 활동과 3개년 예산을 설명하기에 적합하다는 실무 제안이다. 실제 단체 우편주소가 한국이거나 private operating foundation 분류를 신청하면 간소화 서식 1023-EZ를 사용할 수 없다. 분류는 재원 구성과 운영계획을 기준으로 정한다. [IRS 일반 신청서 지침](https://www.irs.gov/instructions/i1023) · [IRS 간소화 서식 자격표 5·28번](https://www.irs.gov/instructions/i1023ez)
+
 ## 누가 무엇을 맡는가
 
 | 시점 | AI가 준비할 일 | 창립자·설립서명인·임원이 맡을 일 |
@@ -38,6 +48,8 @@
 | 델라웨어 연차보고 | exempt domestic corporation은 설립 효력이 발생한 해의 다음 해부터 매년 3월 1일까지 $25 |
 
 델라웨어와 일반 Form 1023을 선택하면 기본 관납료는 **$709부터**다. 자금 담당자는 여기에 실제 추가 쪽수, 대리인 견적, 은행·회계·법률 비용을 더해 첫해 예산을 정한다. 연방 연차 신고는 IRS 분류에 맞게 정하며 private foundation에는 일반적으로 Form 990-PF가 적용된다. 대중 모금을 시작할 지역은 모집 전 주별 등록 대상인지 확인한다. [델라웨어 설립 서식·비용](https://corpfiles.delaware.gov/Corp_Forms/Incorporation%20-%20Exempt.pdf) · [IRS 수수료](https://www.irs.gov/charities-non-profits/form-1023-and-1023-ez-amount-of-user-fee) · [EZ 자격표](https://www.irs.gov/instructions/i1023ez) · [연방 신고 안내](https://www.irs.gov/instructions/i1023) · [주별 모금 등록](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements)
+
+**직접 접수할 때의 예산 예시(2026-12-03 확인).** 주정부 명단에 있는 Harvard Business Services는 송달 대리 서비스 단독 가격을 연 $50로 게시한다. 이 가격을 적용하면 첫해 대리인 $50, 설립증서 1쪽 $109, 이후 일반 Form 1023 신청 $600으로 세 항목은 **$759부터**다. 2쪽 증서를 내면 $768이다. 대리인 선임, 주 접수, 면세 신청 때 각각 지급한다. 연차보고와 전문가 검토 등은 별도이며 실제 계약 전에는 단체에 적용할 견적과 업무 범위를 확인한다. [주정부 등록대리인 명단](https://corp.delaware.gov/agents/) · [대리인 단독 서비스 가격·범위](https://mcd.delawareinc.com/registered-agent)
 
 ## 첫 사업과 자금 계획 초안
 
